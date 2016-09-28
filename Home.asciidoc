@@ -1,0 +1,6 @@
+Welcome to the lk wiki!
+#include<iostram.h>
+main()
+{
+cout<<"Hello world";
+}
